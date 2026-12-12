@@ -1,0 +1,40 @@
+# Unity 불필요 파일/폴더 무시
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+sysinfo.txt
+
+# 사용자 설정/IDE
+.vs/
+*.csproj
+*.sln
+*.user
+*.unityproj
+
+# OS 관련
+.DS_Store
+Thumbs.db
+
+# Unity Collaborate
+.collab/
+
+# 기타
+*.pidb
+*.booproj
+*.svd
+*.userprefs
+*.tmproj
+# Third-party assets: not redistributed here
+/Assets/AssetStore/
+/Assets/EzTornado/
+/Assets/ithappy/
+/Assets/Plugins/
+/Assets/PROMETEO - Car Controller/
+/Assets/Game Sound Solutions - 8 bits Elements/
+/Assets/Font/
+/Assets/sound/
+/Assets/sounds/
