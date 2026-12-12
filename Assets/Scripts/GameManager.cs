@@ -55,7 +55,7 @@ public class GameManager : MonoBehaviour
         totalScore = coinCount * 100 + animalHitCount * 10;
 
         coinUI.text = "Coin : " + coinCount.ToString();
-        animalHitUI.text = "Animla : " + animalHitCount.ToString();
+        animalHitUI.text = "Animal : " + animalHitCount.ToString();
         totalScoreUI.text = "Total Score : " + totalScore.ToString() + " Best Score : " + bestScore.ToString();
     }
 
